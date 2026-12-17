@@ -165,3 +165,15 @@ Use AWS Pricing Calculator with your region and observed request volumes for fin
 
 - WAF and organization-level controls (CloudTrail org trail, Config org rules, Budgets) are account/governance level and should be provisioned in your security baseline stack.
 - Rekognition collection creation is intentionally externalized as a one-time operation.
+
+## Application Screenshots
+
+### 1. Employee Attendance Interface
+The employee interface allows users to capture their face and mark attendance through automated face recognition.
+
+![Employee Attendance](docs/attendance1.png)
+
+### 2. Attendance Dashboard
+The dashboard provides a view of attendance records and employee attendance information.
+
+![Attendance Dashboard](docs/attendance2.png)
